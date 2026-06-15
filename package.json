@@ -1,0 +1,16 @@
+{
+  "name": "party-planner-bot",
+  "version": "1.0.0",
+  "description": "Telegram-бот для планирования вечеринок",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "telegraf": "^4.16.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
